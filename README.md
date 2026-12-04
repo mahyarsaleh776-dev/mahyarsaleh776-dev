@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi, I'm Mahyar 👋
 
-<!--
-**mahyarsaleh776-dev/mahyarsaleh776-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer | Junior QA Engineer**
 
-Here are some ideas to get you started:
+Computer & Automation Engineering graduate from Tishreen University (2025), interested in building web applications and ensuring software quality.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy working across the full development process — from designing REST APIs and building user interfaces to testing features, identifying issues, and improving application reliability.
+
+## 🛠️ Tech Stack
+
+| Area | Tools |
+|---|---|
+| **Frontend** | React, TypeScript, JavaScript (ES6+), HTML5, CSS3 |
+| **Backend** | Node.js, NestJS, REST API Design |
+| **Database** | MongoDB |
+| **Testing & QA** | Manual Testing, API Testing (Postman), Test Case Design, Bug Reporting |
+
+## 🎯 What I'm Working On
+
+- Building full-stack applications with **React, NestJS, and MongoDB**.
+- Improving backend architecture and **REST API design**.
+- Writing practical test scenarios and clear, reproducible **bug reports**.
+- Exploring test automation tools and frameworks.
+
+## 💡 What I Bring
+
+- **Developer + Tester Mindset:** I build features while considering edge cases and potential failures.
+- **Full-Stack Understanding:** I can follow a request from the user interface through the API to the database.
+- **Team Experience:** I've contributed to collaborative projects, working across frontend and backend integration.
+
+## 🤝 Let's Connect
+
+I'm open to collaborating on web development projects, learning from other developers, and exploring opportunities in **Full-Stack Development** and **Software Quality Assurance**.
+
+📫 [LinkedIn](https://www.linkedin.com/in/mahyar-saleh-23b6a9250) · [Email](salehmahyar507@gmail.com) · [Portfolio](https://github.com/mahyarsaleh776-dev)
