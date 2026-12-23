@@ -1,35 +1,36 @@
 # Hi, I'm Mahyar 👋
 
-**Full-Stack Developer | Junior QA Engineer**
+**Junior Full-Stack Developer | React, TypeScript, NestJS, MongoDB**
 
-Computer & Automation Engineering graduate from Tishreen University (2025), interested in building web applications and ensuring software quality.
+Computer & Automation Engineering graduate (Tishreen University, 2025) and graduate of the Bytes4Future full-stack program, funded by the Aga Khan Foundation. I build web applications from the REST API to the user interface, with a strong interest in testing and software quality.
 
-I enjoy working across the full development process — from designing REST APIs and building user interfaces to testing features, identifying issues, and improving application reliability.
+## 🚀 Featured Projects
+
+- **KASKAL**: matches goods loads with trucks already travelling between cities. Team of 4; I worked mainly on the backend.
+  [Backend](https://github.com/mahyarsaleh776-dev/kaskal-backend) · [Frontend](https://github.com/mahyarsaleh776-dev/kaskal-frontend) · [Live demo](https://b4f-hackathon-frontend.vercel.app)
+- **Crown & Anchor Delivery**: food delivery platform with customer, restaurant owner and admin roles. Team project; I worked on authentication, user management and connecting the frontend to the API.
+  [Code](https://github.com/mahyarsaleh776-dev/delivery-app) · [Live demo](https://delivey-app.onrender.com)
+- **Mini Store API**: solo NestJS project with role-based access, an order status workflow, and atomic stock updates that prevent overselling.
+  [Code](https://github.com/mahyarsaleh776-dev/mini-store-api)
 
 ## 🛠️ Tech Stack
 
 | Area | Tools |
 |---|---|
-| **Frontend** | React, TypeScript, JavaScript (ES6+), HTML5, CSS3 |
-| **Backend** | Node.js, NestJS, REST API Design |
-| **Database** | MongoDB |
-| **Testing & QA** | Manual Testing, API Testing (Postman), Test Case Design, Bug Reporting |
+| **Frontend** | React, TypeScript, JavaScript (ES6+), HTML5, CSS3, Tailwind CSS, Vite |
+| **Backend** | Node.js, NestJS, REST API design, JWT authentication, Swagger |
+| **Database** | MongoDB, Mongoose |
+| **Testing & QA** | Jest, Vitest, manual testing, API testing (Postman), test case design, bug reporting |
+| **Tools** | Git, GitHub, Render, Vercel |
 
-## 🎯 What I'm Working On
+## 🎯 Currently Learning
 
-- Building full-stack applications with **React, NestJS, and MongoDB**.
-- Improving backend architecture and **REST API design**.
-- Writing practical test scenarios and clear, reproducible **bug reports**.
-- Exploring test automation tools and frameworks.
-
-## 💡 What I Bring
-
-- **Developer + Tester Mindset:** I build features while considering edge cases and potential failures.
-- **Full-Stack Understanding:** I can follow a request from the user interface through the API to the database.
-- **Team Experience:** I've contributed to collaborative projects, working across frontend and backend integration.
+- Test automation with **Playwright**
+- **CI/CD** with GitHub Actions
+- **PostgreSQL**
 
 ## 🤝 Let's Connect
 
-I'm open to collaborating on web development projects, learning from other developers, and exploring opportunities in **Full-Stack Development** and **Software Quality Assurance**.
+I'm open to junior roles in **Full-Stack Development** and **Software Quality Assurance**.
 
-📫 [LinkedIn](https://www.linkedin.com/in/mahyar-saleh-23b6a9250) · [Email](salehmahyar507@gmail.com) · [Portfolio](https://github.com/mahyarsaleh776-dev)
+📫 [LinkedIn](https://www.linkedin.com/in/mahyar-saleh-23b6a9250) · [Email](mailto:salehmahyar507@gmail.com)
