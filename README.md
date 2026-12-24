@@ -2,7 +2,7 @@
 
 **Junior Full-Stack Developer | React, TypeScript, NestJS, MongoDB**
 
-Computer & Automation Engineering graduate (Tishreen University, 2025) and graduate of the Bytes4Future full-stack program, funded by the Aga Khan Foundation. I build web applications from the REST API to the user interface, with a strong interest in testing and software quality.
+Computer Engineering and Automatic Control graduate (Latakia University, formerly Tishreen University, 2025) and graduate of the Bytes4Future full-stack program, funded by the Aga Khan Foundation. I build web applications from the REST API to the user interface, with a strong interest in testing and software quality.
 
 ## 🚀 Featured Projects
 
